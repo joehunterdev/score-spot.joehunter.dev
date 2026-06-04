@@ -1,0 +1,13 @@
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+RewriteBase /
+
+# Serve existing files and directories as-is (content pages, assets, sitemap, robots.txt)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route everything else to index.html (React SPA fallback)
+RewriteRule ^ index.html [L]

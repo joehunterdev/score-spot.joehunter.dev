@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://score-spot.joehunter.dev/sitemap.xml
